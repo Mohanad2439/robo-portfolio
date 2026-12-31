@@ -115,6 +115,25 @@
 
     /* one floor per project: add a project by adding a floor */
     { id:'projects', label:'Projects', floors:[
+      { title:'Daybench Ask',
+        body:[
+          "An AI app that helps small service businesses run their day. The owner asks a question, like \"Who still owes me money?\", and gets a working screen back instead of a paragraph, with buttons that really change the data.",
+          "I built it with Ammar Ahmed (Sodaguyprime) for the Burn The Chat buildathon in December 2026."
+        ],
+        right:[
+          { t:'chips', label:'BUILT WITH', items:['Next.js','React','TypeScript','Tailwind CSS','OpenUI'] },
+          { t:'list', label:'MY PART', items:[
+            { title:'The ask experience', meta:'Home screen, streamed answers, history, follow-up questions and undo' },
+            { title:'Customer screens', meta:'Customer lists, history, rebooking and notes' },
+            { title:'Usage limits and saved answers', meta:'Rate limits, a daily cap and instant replies to suggested questions' },
+            { title:'Arabic and dark mode', meta:'Right-to-left layout and Arabic across the app' },
+          ]},
+          { t:'buttons', items:[
+            { label:'View code', href:'https://github.com/Sodaguyprime/daybench-ask' },
+            { label:'Live demo', href:'https://daybench-ask.vercel.app', style:'hot' },
+          ]},
+        ]},
+
       { title:'Off-side Store',
         body:[ "A responsive e-commerce front end for a football jersey store. It has product listings, size and quantity selection, and totals that update in real time as you shop." ],
         right:[
@@ -154,7 +173,7 @@
         right:[
           { t:'chips', label:'STACK', items:['React','Node.js','Supabase','Microsoft Azure','Docker'] },
           { t:'list', label:'MY ROLE', items:[
-            { title:'Supporting contributor', meta:'Resolved key issues with data storing and fetching , added a docker container and deployed the system on Micorsoft Azure' },
+            { title:'Supporting contributor', meta:'Resolved key issues with data storing and fetching , added a docker container and deployed the system on Microsoft Azure' },
           ]},
         ]},
     ]},
